@@ -1,1 +1,1 @@
-Welcome to the IDC_Manage wiki!
+人生须折腾！
